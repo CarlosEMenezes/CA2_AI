@@ -1,0 +1,7 @@
+# The CSP library is pinned exactly: a different version may return a different (equally valid) allocation.
+python-constraint==1.4.0
+# Only needed by the Generative AI solution in Section 5.
+ortools>=9.10
+matplotlib
+pandas
+jupyter

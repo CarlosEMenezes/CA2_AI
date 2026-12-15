@@ -1,0 +1,12 @@
+# Python and Jupyter leftovers
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+
+# Temporary files Word creates while a document is open
+~$*
+
+# Local working material, not part of the submission
+commit_steps/
+superseded_drafts/
+COMMIT_GUIDE.md
